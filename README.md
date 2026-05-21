@@ -21,4 +21,4 @@ using transfer learning.
 - Python, TensorFlow, Keras, OpenCV
 
 ## 👥 Authors
-Steve, Rio, Salwa
+Steve, Aurelio, Salwa
